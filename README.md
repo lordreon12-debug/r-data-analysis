@@ -44,5 +44,3 @@ install.packages(c("eurostat", "dplyr", "ggplot2", "treemap", "RColorBrewer",
 Then open either notebook and run all cells — both pull their data automatically (Eurostat API /
 bundled `Sleuth2` dataset), so nothing needs to be downloaded manually.
 
-**Note:** analysis commentary in both notebooks is in Czech (original coursework language) —
-happy to translate on request.
